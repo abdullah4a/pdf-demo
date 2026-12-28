@@ -30,5 +30,4 @@ build/
 !**/src/test/**/build/
 
 ### VS Code ###
-node_modules
-config.bat
+.vscode/
